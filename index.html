@@ -114,6 +114,16 @@ section h2 em{font-style:normal;background:linear-gradient(90deg,var(--gold2),va
 footer{border-top:1px solid rgba(255,255,255,.06);padding:44px 22px;text-align:center;color:var(--sub);font-size:.85rem}
 footer .brand{color:var(--gold2);font-weight:800;letter-spacing:2px;margin-bottom:8px}
 
+
+/* floating contact dock */
+.dock{position:fixed;right:18px;bottom:18px;z-index:90;display:flex;flex-direction:column;gap:10px}
+.dock a{display:flex;align-items:center;gap:9px;padding:13px 18px;border-radius:50px;font-weight:800;font-size:.92rem;letter-spacing:.3px;text-decoration:none;box-shadow:0 12px 32px rgba(0,0,0,.55);backdrop-filter:blur(8px);transition:transform .25s var(--ease),box-shadow .25s}
+.dock a:hover{transform:translateY(-3px) scale(1.03)}
+.dock .kakao{background:#FAE100;color:#191600}
+.dock .tele{background:linear-gradient(135deg,#37AEE2,#1C93D0);color:#fff}
+.dock svg{width:20px;height:20px;flex:none}
+@media(max-width:640px){.dock{right:12px;bottom:12px}.dock a{padding:12px 16px;font-size:.85rem}.dock .label{display:none}.dock a{border-radius:50%}.dock svg{width:24px;height:24px}}
+
 /* reveal */
 .reveal{opacity:0;transform:translateY(26px);transition:opacity .8s var(--ease),transform .8s var(--ease)}
 .reveal.in{opacity:1;transform:translateY(0)}
@@ -260,8 +270,20 @@ footer .brand{color:var(--gold2);font-weight:800;letter-spacing:2px;margin-botto
 <footer>
   <div class="brand">BENZ KARAOKE · DA NANG</div>
   <p>다낭 팜반동 한인타운 · 누민 플라자 5층 · <a href="tel:+84353463984">+84 353 463 984</a></p>
+  <p style="margin-top:6px"><a href="https://open.kakao.com/o/sLX3zbYi" target="_blank" rel="noopener">카카오톡 예약</a> · <a href="https://t.me/DNBAM99" target="_blank" rel="noopener">텔레그램 예약</a></p>
   <p style="margin-top:6px">© 2026 벤츠 가라오케. All rights reserved.</p>
 </footer>
+
+<div class="dock" aria-label="예약 문의 바로가기">
+  <a class="kakao" href="https://open.kakao.com/o/sLX3zbYi" target="_blank" rel="noopener" aria-label="카카오톡 예약 문의">
+    <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 3C6.5 3 2 6.6 2 11c0 2.9 1.9 5.4 4.8 6.9-.2.7-.7 2.6-.9 3.3 0 0-.1.5.2.7.3.2.7 0 .7 0 1-.6 3-2 4-2.7.4 0 .8.1 1.2.1 5.5 0 10-3.6 10-8s-4.5-8-10-8z"/></svg>
+    <span class="label">카카오톡 예약</span>
+  </a>
+  <a class="tele" href="https://t.me/DNBAM99" target="_blank" rel="noopener" aria-label="텔레그램 예약 문의">
+    <svg viewBox="0 0 24 24" fill="currentColor"><path d="M21.9 4.3 18.7 19c-.2 1-.8 1.2-1.7.8l-4.6-3.4-2.2 2.1c-.2.3-.5.5-.9.5l.3-4.6L18 6.5c.4-.3-.1-.5-.6-.2L7.2 13.2l-4.5-1.4c-1-.3-1-1 .2-1.4l17.6-6.8c.8-.3 1.6.2 1.4 1.7z"/></svg>
+    <span class="label">텔레그램 예약</span>
+  </a>
+</div>
 
 <div class="lightbox" id="lightbox"><img src="" alt="" id="lightboxImg"></div>
 
