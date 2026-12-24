@@ -83,6 +83,8 @@ th,td{padding:14px 16px;text-align:left;border-bottom:1px solid var(--line);font
 th{background:#1d1d2b;color:var(--gold2)}
 td{color:var(--txt)}
 tr:last-child td{border-bottom:none}
+td.group{background:rgba(212,175,55,.08);color:var(--gold2);font-weight:700;font-size:.88rem;letter-spacing:.5px}
+td.price{color:var(--gold2);font-weight:700;white-space:nowrap}
 .note{background:var(--bg2);border-left:3px solid var(--gold);padding:16px 20px;border-radius:8px;color:var(--sub);margin-top:16px;font-size:0.92rem}
 .info-list{list-style:none}
 .info-list li{padding:10px 0;border-bottom:1px dashed var(--line)}
@@ -200,17 +202,38 @@ figure.photo img{cursor:zoom-in}
 
 <section id="pricing" class="reveal">
   <h2>4. 주대 가격 정리</h2>
-  <p class="lead">검색된 최신 후기와 안내를 기준으로 정리한 예상 가격입니다. 실제 가격·프로모션은 방문 전 카카오톡 예약 시 확인하세요.</p>
+  <p class="lead">매장 공식 안내 기준 인원별 세트 가격입니다. (롱타임 포함)</p>
   <table>
-    <tr><th>세트</th><th>내용 (예시)</th></tr>
-    <tr><td>1~4인 맥주 세트</td><td>약 110달러 (1인당 약 27~55달러)</td></tr>
-    <tr><td>소주 세트</td><td>약 130달러</td></tr>
-    <tr><td>양주 세트</td><td>약 150달러</td></tr>
-    <tr><td>5인 이상 단체</td><td>약 220달러 (세트 공유)</td></tr>
-    <tr><td>1인 기준</td><td>60달러부터 시작 (매장 안내 기준)</td></tr>
-    <tr><td>초이스(아가씨) 비용</td><td>TC 50달러 / 숏 170달러 / 롱 200달러 수준 (매장 정책 확인 필요)</td></tr>
+    <tr><th>코스 (인원 기준)</th><th>사이드</th><th>가격</th></tr>
+    <tr><td colspan="3" class="group">1명 기준</td></tr>
+    <tr><td>맥주세트 + 롱 (1명)</td><td>1인</td><td class="price">270 달러</td></tr>
+    <tr><td>소주세트 + 롱 (1명)</td><td>1인</td><td class="price">290 달러</td></tr>
+    <tr><td colspan="3" class="group">2명 기준</td></tr>
+    <tr><td>맥주세트 + 롱 (2명)</td><td>1인</td><td class="price">250 달러</td></tr>
+    <tr><td>소주세트 + 롱 (2명)</td><td>1인</td><td class="price">265 달러</td></tr>
+    <tr><td colspan="3" class="group">3명 기준</td></tr>
+    <tr><td>맥주세트 + 롱 (3명)</td><td>1인</td><td class="price">230 달러</td></tr>
+    <tr><td>소주세트 + 롱 (3명)</td><td>1인</td><td class="price">240 달러</td></tr>
+    <tr><td colspan="3" class="group">4명 기준</td></tr>
+    <tr><td>맥주세트 + 롱 (4명)</td><td>1인</td><td class="price">220 달러</td></tr>
+    <tr><td>소주세트 + 롱 (4명)</td><td>1인</td><td class="price">225 달러</td></tr>
+    <tr><td colspan="3" class="group">5명 기준</td></tr>
+    <tr><td>맥주세트 + 롱 (5명)</td><td>1인</td><td class="price">230 달러</td></tr>
+    <tr><td>소주세트 + 롱 (5명)</td><td>1인</td><td class="price">240 달러</td></tr>
+    <tr><td colspan="3" class="group">6명 기준</td></tr>
+    <tr><td>맥주세트 + 롱 (6명)</td><td>1인</td><td class="price">230 달러</td></tr>
+    <tr><td>소주세트 + 롱 (6명)</td><td>1인</td><td class="price">240 달러</td></tr>
+    <tr><td colspan="3" class="group">7명 기준</td></tr>
+    <tr><td>맥주세트 + 롱 (7명)</td><td>1인</td><td class="price">235 달러</td></tr>
+    <tr><td>소주세트 + 롱 (7명)</td><td>1인</td><td class="price">245 달러</td></tr>
+    <tr><td colspan="3" class="group">8명 기준</td></tr>
+    <tr><td>맥주세트 + 롱 (8명)</td><td>1인</td><td class="price">220 달러</td></tr>
+    <tr><td>소주세트 + 롱 (8명)</td><td>1인</td><td class="price">230 달러</td></tr>
+    <tr><td colspan="3" class="group">기타</td></tr>
+    <tr><td>에코 (아가씨만)</td><td>1인</td><td class="price">220 달러</td></tr>
+    <tr><td colspan="3" class="group">가라오케이이기 때문에 술을 드시는 것과 금액 차이가 거의 없는 점 양해 부탁드립니다.</td></tr>
   </table>
-  <div class="note">⚠️ 주대는 인원수로 단순 나눌 때와 현장 결제 구조가 다를 수 있습니다. 기본 안주(과일·마른안주) 포함 여부와 추가 비용을 사전에 확인하는 것이 좋습니다.</div>
+  <div class="note">⚠️ 위 가격은 매장 공식 안내 기준이며, 방문 시점에 따라 변경될 수 있으니 카카오톡(benz01)으로 최종 확인 후 방문하시는 것을 권장합니다.</div>
 </section>
 
 <section id="system" class="reveal">
