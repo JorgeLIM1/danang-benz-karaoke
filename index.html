@@ -10,7 +10,7 @@
 <meta property="og:description" content="다낭 팜반동 한인타운 누민 플라자 5층에 위치한 프리미엄 KTV, 벤츠 가라오케. 룸 등급별 세트, 초이스 시스템, 방문 가이드를 정리했습니다.">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="ko_KR">
-<meta property="og:image" content="img/entrance.png">
+<meta property="og:image" content="img/hero.webp">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -44,7 +44,7 @@ body{background:var(--bg);color:var(--txt);font-family:'Pretendard','Apple SD Go
 a{color:var(--gold2)}
 .wrap{max-width:960px;margin:0 auto;padding:0 20px}
 header.hero{
-  background:linear-gradient(160deg,rgba(11,11,16,.82) 0%,rgba(26,16,48,.82) 55%,rgba(11,11,16,.9) 100%),url('img/entrance.png') center/cover no-repeat;
+  background:linear-gradient(160deg,rgba(11,11,16,.82) 0%,rgba(26,16,48,.82) 55%,rgba(11,11,16,.9) 100%),url('img/hero.webp') center/cover no-repeat;
   border-bottom:1px solid var(--line);
   padding:110px 20px 80px;text-align:center;
 }
@@ -77,6 +77,10 @@ footer{border-top:1px solid var(--line);padding:36px 20px;text-align:center;colo
 figure.photo{background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden;margin:0}
 figure.photo img{width:100%;height:240px;object-fit:cover;display:block}
 figure.photo figcaption{padding:12px 16px;color:var(--sub);font-size:0.9rem}
+.gallery-grid{grid-template-columns:repeat(auto-fill,minmax(220px,1fr))}
+figure.photo.tall img{height:340px}
+figure.photo.wide{display:block;margin-top:16px}
+figure.photo.wide img{width:100%;height:auto;max-height:480px;object-fit:cover}
 .map-wrap{border-radius:14px;overflow:hidden;border:1px solid var(--line)}
 </style>
 </head>
@@ -113,13 +117,22 @@ figure.photo figcaption{padding:12px 16px;color:var(--sub);font-size:0.9rem}
 
 <section id="gallery">
   <h2>시설 사진</h2>
-  <p class="lead">프리미엄 LED 룸과 세련된 entrance 분위기를 확인해 보세요.</p>
-  <div class="grid">
-    <figure class="photo"><img src="img/karaoke-room.png" alt="다낭 벤츠 가라오케 VIP룸 내부 - LED 조명과 대형 스크린" loading="lazy"><figcaption>프리미엄 LED 룸 (이미지)</figcaption></figure>
-    <figure class="photo"><img src="img/entrance.png" alt="벤츠 가라오케 엔트랜스 - 골든 사이니지" loading="lazy"><figcaption>엔트랜스 · VIP KTV entrance (이미지)</figcaption></figure>
+  <p class="lead">실제 매장 사진 (출처: benzkaraoke.com 공식) — LED 룸부터 라운지까지 한눈에 확인해 보세요.</p>
+  <div class="grid gallery-grid">
+    <figure class="photo tall"><img src="img/room-01.webp" alt="다낭 벤츠 가라오케 - 골드와 블루 LED 조명의 룸" loading="lazy"><figcaption>LED 룸 (room-01)</figcaption></figure>
+    <figure class="photo tall"><img src="img/room-08.webp" alt="다낭 벤츠 가라오케 - 원형 LED 천장과 소파가 있는 실제 룸" loading="lazy"><figcaption>LED 룸 (room-08)</figcaption></figure>
+    <figure class="photo"><img src="img/thumb-01.webp" alt="다낭 벤츠 가라오케 룸 사진 1" loading="lazy"><figcaption>룸 사진 1</figcaption></figure>
+    <figure class="photo"><img src="img/thumb-02.webp" alt="다낭 벤츠 가라오케 룸 사진 2" loading="lazy"><figcaption>룸 사진 2</figcaption></figure>
+    <figure class="photo"><img src="img/thumb-03.webp" alt="다낭 벤츠 가라오케 룸 사진 3" loading="lazy"><figcaption>룸 사진 3</figcaption></figure>
+    <figure class="photo"><img src="img/thumb-04.webp" alt="다낭 벤츠 가라오케 룸 사진 4" loading="lazy"><figcaption>룸 사진 4</figcaption></figure>
+    <figure class="photo"><img src="img/thumb-05.webp" alt="다낭 벤츠 가라오케 룸 사진 5" loading="lazy"><figcaption>룸 사진 5</figcaption></figure>
+    <figure class="photo"><img src="img/thumb-06.webp" alt="다낭 벤츠 가라오케 룸 사진 6" loading="lazy"><figcaption>룸 사진 6</figcaption></figure>
+    <figure class="photo"><img src="img/thumb-07.webp" alt="다낭 벤츠 가라오케 룸 사진 7" loading="lazy"><figcaption>룸 사진 7</figcaption></figure>
+    <figure class="photo"><img src="img/thumb-08.webp" alt="다낭 벤츠 가라오케 룸 사진 8" loading="lazy"><figcaption>룸 사진 8</figcaption></figure>
   </div>
-  <div class="note">📷 실제 매장 사진은 방문 전 카카오톡(benz01)으로 받아보실 수 있으며, 현재 사진은 분위기 표현용 AI 이미지입니다.</div>
-</section>
+  <figure class="photo wide"><img src="img/tour.webp" alt="다낭 벤츠 가라오케 전체 투어 포스터" loading="lazy"><figcaption>전체 투어 안내 이미지</figcaption></figure>
+  <div class="note">📷 사진 출처: <a href="https://benzkaraoke.com/" target="_blank" rel="noopener">benzkaraoke.com</a> (공식). 더 많은 사진은 공식 사이트 또는 카카오톡(benz01)에서 받을 수 있습니다.</div>
+</section></section>
 
 <section id="map">
   <h2>구글 지도</h2>
