@@ -10,6 +10,7 @@
 <meta property="og:description" content="다낭 팜반동 한인타운 누민 플라자 5층에 위치한 프리미엄 KTV, 벤츠 가라오케. 룸 등급별 세트, 초이스 시스템, 방문 가이드를 정리했습니다.">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="ko_KR">
+<meta property="og:image" content="img/entrance.png">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -43,9 +44,9 @@ body{background:var(--bg);color:var(--txt);font-family:'Pretendard','Apple SD Go
 a{color:var(--gold2)}
 .wrap{max-width:960px;margin:0 auto;padding:0 20px}
 header.hero{
-  background:linear-gradient(160deg,#0b0b10 0%,#1a1030 55%,#0b0b10 100%);
+  background:linear-gradient(160deg,rgba(11,11,16,.82) 0%,rgba(26,16,48,.82) 55%,rgba(11,11,16,.9) 100%),url('img/entrance.png') center/cover no-repeat;
   border-bottom:1px solid var(--line);
-  padding:90px 20px 70px;text-align:center;
+  padding:110px 20px 80px;text-align:center;
 }
 header.hero .badge{display:inline-block;border:1px solid var(--gold);color:var(--gold2);border-radius:999px;padding:6px 18px;font-size:0.85rem;letter-spacing:2px;margin-bottom:24px}
 header.hero h1{font-size:clamp(2rem,5vw,3.2rem);font-weight:800;background:linear-gradient(90deg,var(--gold),var(--gold2));-webkit-background-clip:text;background-clip:text;color:transparent;margin-bottom:16px}
@@ -73,6 +74,10 @@ footer{border-top:1px solid var(--line);padding:36px 20px;text-align:center;colo
 .toc{background:var(--bg2);border:1px solid var(--line);border-radius:14px;padding:24px}
 .toc a{display:block;padding:6px 0;color:var(--txt);text-decoration:none}
 .toc a:hover{color:var(--gold2)}
+figure.photo{background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden;margin:0}
+figure.photo img{width:100%;height:240px;object-fit:cover;display:block}
+figure.photo figcaption{padding:12px 16px;color:var(--sub);font-size:0.9rem}
+.map-wrap{border-radius:14px;overflow:hidden;border:1px solid var(--line)}
 </style>
 </head>
 <body>
@@ -92,6 +97,8 @@ footer{border-top:1px solid var(--line);padding:36px 20px;text-align:center;colo
 <section>
   <nav class="toc">
     <strong style="color:var(--gold2)">목차</strong>
+    <a href="#gallery">0-1. 시설 사진</a>
+    <a href="#map">0-2. 구글 지도</a>
     <a href="#about">1. 벤츠 가라오케 소개</a>
     <a href="#location">2. 위치 및 오시는 길</a>
     <a href="#rooms">3. 룸 등급 안내</a>
@@ -102,6 +109,24 @@ footer{border-top:1px solid var(--line);padding:36px 20px;text-align:center;colo
     <a href="#faq">8. 자주 묻는 질문</a>
     <a href="#reservation">9. 예약 안내</a>
   </nav>
+</section>
+
+<section id="gallery">
+  <h2>시설 사진</h2>
+  <p class="lead">프리미엄 LED 룸과 세련된 entrance 분위기를 확인해 보세요.</p>
+  <div class="grid">
+    <figure class="photo"><img src="img/karaoke-room.png" alt="다낭 벤츠 가라오케 VIP룸 내부 - LED 조명과 대형 스크린" loading="lazy"><figcaption>프리미엄 LED 룸 (이미지)</figcaption></figure>
+    <figure class="photo"><img src="img/entrance.png" alt="벤츠 가라오케 엔트랜스 - 골든 사이니지" loading="lazy"><figcaption>엔트랜스 · VIP KTV entrance (이미지)</figcaption></figure>
+  </div>
+  <div class="note">📷 실제 매장 사진은 방문 전 카카오톡(benz01)으로 받아보실 수 있으며, 현재 사진은 분위기 표현용 AI 이미지입니다.</div>
+</section>
+
+<section id="map">
+  <h2>구글 지도</h2>
+  <p class="lead">누민 플라자 호텔 5층 — 팜반동 한인타운 중심에 있습니다.</p>
+  <div class="map-wrap">
+    <iframe src="https://www.google.com/maps?q=132+Ph%E1%BA%A1m+V%C4%83n+%C4%90%E1%BB%93ng,+An+H%E1%BA%A3i+B%E1%BA%AFc,+S%C6%A1n+Tr%C3%A0,+%C4%90%C3%A0+N%E1%BA%B5ng&output=embed" width="100%" height="420" style="border:0;border-radius:14px" loading="lazy" allowfullscreen referrerpolicy="no-referrer-when-downgrade" title="다낭 벤츠 가라오케 구글 지도"></iframe>
+  </div>
 </section>
 
 <section id="about">
