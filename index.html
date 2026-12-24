@@ -21,7 +21,7 @@
   "name": "다낭 벤츠 가라오케 (Benz Karaoke Da Nang)",
   "description": "다낭 누민 플라자 호텔 5층 프리미엄 가라오케(KTV). LED 룸, 한국어 지원, 인원별 세트 운영.",
   "address": {"@type":"PostalAddress","streetAddress":"132 Phạm Văn Đồng, An Hải Bắc, Sơn Trà","addressLocality":"Đà Nẵng","postalCode":"550000","addressCountry":"VN"},
-  "telephone": "+84-355-932-143",
+  "telephone": "+84-353-463-984",
   "openingHours": "18:00-24:00",
   "priceRange": "$$$",
   "aggregateRating": {"@type":"AggregateRating","ratingValue":"4.9","reviewCount":"268"}
@@ -225,8 +225,9 @@ footer .brand{color:var(--gold2);font-weight:800;letter-spacing:2px;margin-botto
     <div class="info-cards">
       <div class="icard"><b>주소</b><p>132 Phạm Văn Đồng, An Hải Bắc, Sơn Trà, Đà Nẵng (누민 플라자 5층)</p></div>
       <div class="icard"><b>영업시간</b><p>오후 6시 ~ 자정 (첫 타임은 5시 30분 도착 권장)</p></div>
-      <div class="icard"><b>전화</b><p>+84 355 932 143</p></div>
-      <div class="icard"><b>예약</b><p>카카오톡 benz01 · 텔레그램 @benzkaraoke</p></div>
+      <div class="icard"><b>전화</b><p><a href="tel:+84353463984">+84 353 463 984</a></p></div>
+      <div class="icard"><b>카카오톡</b><p><a href="https://open.kakao.com/o/sLX3zbYi" target="_blank" rel="noopener">open.kakao.com/o/sLX3zbYi</a></p></div>
+      <div class="icard"><b>텔레그램</b><p><a href="https://t.me/DNBAM99" target="_blank" rel="noopener">@DNBAM99</a></p></div>
     </div>
   </div>
 </section>
@@ -237,8 +238,11 @@ footer .brand{color:var(--gold2);font-weight:800;letter-spacing:2px;margin-botto
     <h2>예약 <em>문의</em></h2>
     <p class="lead">아래 정보를 남겨주시면 순서대로 안내드립니다. 성수기·주말은 미리 예약을 권장합니다.</p>
     <form class="form" id="reserveForm">
-      <label>카카오톡 ID</label>
-      <input type="text" id="fKakao" placeholder="예: benz01" required>
+      <label>빠른 예약</label>
+      <div style="display:flex;gap:10px;flex-wrap:wrap">
+        <a class="btn gold" style="flex:1;text-align:center;min-width:200px" href="https://open.kakao.com/o/sLX3zbYi" target="_blank" rel="noopener">카카오톡 예약</a>
+        <a class="btn ghost" style="flex:1;text-align:center;min-width:200px" href="https://t.me/DNBAM99" target="_blank" rel="noopener">텔레그램 예약</a>
+      </div>
       <label>인원</label>
       <select id="fPeople">
         <option>1명</option><option>2명</option><option>3명</option><option>4명</option>
@@ -248,14 +252,14 @@ footer .brand{color:var(--gold2);font-weight:800;letter-spacing:2px;margin-botto
       <input type="text" id="fDate" placeholder="예: 12월 31일 저녁 6시" required>
       <label>요청사항 (선택)</label>
       <textarea id="fNote" rows="3" placeholder="세트 종류, 픽업 여부 등"></textarea>
-      <button type="button" class="btn gold" onclick="sendKakao()">카카오톡으로 예약 문의 보내기</button>
+      <button type="button" class="btn gold" onclick="copyReserve()">예약 내용 복사하고 카카오톡 열기</button>
     </form>
   </div>
 </section>
 
 <footer>
   <div class="brand">BENZ KARAOKE · DA NANG</div>
-  <p>다낭 팜반동 한인타운 · 누민 플라자 5층 · +84 355 932 143</p>
+  <p>다낭 팜반동 한인타운 · 누민 플라자 5층 · <a href="tel:+84353463984">+84 353 463 984</a></p>
   <p style="margin-top:6px">© 2026 벤츠 가라오케. All rights reserved.</p>
 </footer>
 
@@ -268,15 +272,15 @@ const lb=document.getElementById('lightbox'),lbi=document.getElementById('lightb
 document.querySelectorAll('.gal img').forEach(img=>img.addEventListener('click',()=>{lbi.src=img.src;lbi.alt=img.alt;lb.classList.add('open')}));
 lb.addEventListener('click',()=>lb.classList.remove('open'));
 document.addEventListener('keydown',e=>{if(e.key==='Escape')lb.classList.remove('open')});
-function sendKakao(){
-  const k=document.getElementById('fKakao').value.trim();
+function copyReserve(){
   const p=document.getElementById('fPeople').value;
   const d=document.getElementById('fDate').value.trim();
   const n=document.getElementById('fNote').value.trim();
-  if(!k||!d){alert('카카오톡 ID와 방문 날짜/시간을 입력해주세요.');return;}
-  const msg=`[벤츠 가라오케 예약 문의]%0A인원: ${p}%0A날짜: ${d}%0A카톡ID: ${k}%0A요청: ${n||'없음'}`;
-  window.open(`https://qr.kakao.com/talk/${k}`,'_blank');
-  alert('카카오톡 대화창이 열립니다. 아래 내용을 복사해서 보내주세요:\n\n' + decodeURIComponent(msg));
+  if(!d){alert('방문 날짜/시간을 입력해주세요.');return;}
+  const msg='[벤츠 가라오케 예약 문의]\n인원: '+p+'\n날짜: '+d+'\n요청: '+(n||'없음');
+  if(navigator.clipboard){navigator.clipboard.writeText(msg).catch(()=>{});}
+  window.open('https://open.kakao.com/o/sLX3zbYi','_blank');
+  alert('예약 내용이 복사되었습니다. 카카오톡 대화창에 붙여넣기(Ctrl/Cmd+V) 후 보내주세요!\n\n'+msg);
 }
 </script>
 </body>
