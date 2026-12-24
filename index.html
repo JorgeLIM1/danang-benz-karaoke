@@ -97,8 +97,16 @@ section h2 em{font-style:normal;background:linear-gradient(90deg,var(--gold2),va
 
 /* map */
 .map-wrap{border-radius:18px;overflow:hidden;border:1px solid var(--line);box-shadow:0 20px 60px rgba(0,0,0,.4)}
-.map-wrap iframe{display:block;width:100% !important;height:440px;border:0}
-@media(max-width:640px){.map-wrap iframe{height:300px}}
+.map-wrap iframe{display:block;width:100%;height:440px;border:0}
+.map-card{display:none}
+@media(max-width:640px){
+  .map-wrap iframe{display:none}
+  .map-card{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;height:280px;border-radius:18px;border:1px solid rgba(212,175,55,.35);text-decoration:none;background:linear-gradient(160deg,rgba(212,175,55,.12),rgba(13,13,20,.9)),repeating-linear-gradient(45deg,rgba(255,255,255,.03) 0 12px,transparent 12px 24px);transition:.25s}
+  .map-card:active{transform:scale(.98)}
+  .map-card .pin{width:46px;height:46px;filter:drop-shadow(0 6px 14px rgba(212,175,55,.45))}
+  .map-card b{color:var(--gold2);font-size:1.05rem}
+  .map-card span{color:var(--sub);font-size:.88rem}
+}
 .info-cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px;margin-top:22px}
 .icard{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px}
 .icard b{color:var(--gold2);display:block;margin-bottom:6px;font-size:.92rem}
@@ -233,6 +241,11 @@ footer .brand{color:var(--gold2);font-weight:800;letter-spacing:2px;margin-botto
     <p class="lead">누민 플라자 호텔 5층 — 한인타운 중심, 엘리베이터로 바로 이동합니다.</p>
     <div class="map-wrap">
       <iframe src="https://www.google.com/maps?q=132+Ph%E1%BA%A1m+V%C4%83n+%C4%90%E1%BB%93ng,+An+H%E1%BA%A3i+B%E1%BA%AFc,+S%C6%A1n+Tr%C3%A0,+%C4%90%C3%A0+N%E1%BA%B5ng&output=embed" style="border:0;display:block;width:100%;height:440px" loading="lazy" allowfullscreen referrerpolicy="no-referrer-when-downgrade" title="다낭 벤츠 가라오케 지도"></iframe>
+      <a class="map-card" href="https://www.google.com/maps?q=132+Ph%E1%BA%A1m+V%C4%83n+%C4%90%E1%BB%93ng,+An+H%E1%BA%A3i+B%E1%BA%AFc,+S%C6%A1n+Tr%C3%A0,+%C4%90%C3%A0+N%E1%BA%B5ng" target="_blank" rel="noopener">
+        <svg class="pin" viewBox="0 0 24 24" fill="#D4AF37"><path d="M12 2C8.1 2 5 5.1 5 9c0 5.2 7 13 7 13s7-7.8 7-13c0-3.9-3.1-7-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg>
+        <b>Google 지도에서 열기</b>
+        <span>탭하면 지도 앱이 열립니다 ↗</span>
+      </a>
     </div>
     <div class="info-cards">
       <div class="icard"><b>주소</b><p>132 Phạm Văn Đồng, An Hải Bắc, Sơn Trà, Đà Nẵng (누민 플라자 5층)</p></div>
@@ -286,24 +299,6 @@ footer .brand{color:var(--gold2);font-weight:800;letter-spacing:2px;margin-botto
     <span class="label">텔레그램 예약</span>
   </a>
 </div>
-
-<script>
-(function(){
-  var f=document.querySelector('.map-wrap iframe');
-  if(!f) return;
-  function size(){
-    if(window.innerWidth<=640){
-      f.style.width='100%';
-      f.style.height='300px';
-    } else {
-      f.style.width='100%';
-      f.style.height='440px';
-    }
-  }
-  size();
-  window.addEventListener('resize', size);
-})();
-</script>
 
 <div class="lightbox" id="lightbox"><img src="" alt="" id="lightboxImg"></div>
 
