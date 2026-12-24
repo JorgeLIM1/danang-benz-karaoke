@@ -97,8 +97,8 @@ section h2 em{font-style:normal;background:linear-gradient(90deg,var(--gold2),va
 
 /* map */
 .map-wrap{border-radius:18px;overflow:hidden;border:1px solid var(--line);box-shadow:0 20px 60px rgba(0,0,0,.4)}
-.map-wrap iframe{display:block;width:100% !important;height:440px}
-@media(max-width:640px){.map-wrap iframe{height:320px}}
+.map-wrap iframe{display:block;width:100% !important;height:440px;border:0}
+@media(max-width:640px){.map-wrap iframe{height:300px}}
 .info-cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px;margin-top:22px}
 .icard{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px}
 .icard b{color:var(--gold2);display:block;margin-bottom:6px;font-size:.92rem}
@@ -286,6 +286,24 @@ footer .brand{color:var(--gold2);font-weight:800;letter-spacing:2px;margin-botto
     <span class="label">텔레그램 예약</span>
   </a>
 </div>
+
+<script>
+(function(){
+  var f=document.querySelector('.map-wrap iframe');
+  if(!f) return;
+  function size(){
+    if(window.innerWidth<=640){
+      f.style.width='100%';
+      f.style.height='300px';
+    } else {
+      f.style.width='100%';
+      f.style.height='440px';
+    }
+  }
+  size();
+  window.addEventListener('resize', size);
+})();
+</script>
 
 <div class="lightbox" id="lightbox"><img src="" alt="" id="lightboxImg"></div>
 
